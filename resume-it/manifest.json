@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "audience": "public-default-only",
+  "files": {
+    "assets/images/cc.png": "a0e91e7d0b08374927db0ff0cbb63b538612eaedbc2c574e8cca60beb9dd0c9b",
+    "assets/images/mcpadvisor-show.jpg": "504f582934a6e03e7de236ba8387cf51ce098329136227e6d00f10d883318d0a",
+    "assets/images/xiaohui.jpg": "380b08bedab3705c8ba802a657728ee31451eeebe2e9861c92eeb8827f6e036c",
+    "assets/scripts.js": "a8885006ee0e235007a0a57d24bf1652b5743ba0d65d1318f8a2a4d5e18a975d",
+    "assets/styles.css": "94f428b28ee106092e36911b60b8f0a90e6cea8726df2fce89945f2d930edfb9",
+    "fonts/fontawesome-webfont.eot": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979",
+    "fonts/fontawesome-webfont.svg": "ad6157926c1622ba4e1d03d478f1541368524bfc46f51e42fe0d945f7ef323e4",
+    "fonts/fontawesome-webfont.ttf": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8",
+    "fonts/fontawesome-webfont.woff": "ba0c59deb5450f5cb41b3f93609ee2d0d995415877ddfa223e8a8a7533474f07",
+    "fonts/fontawesome-webfont.woff2": "2adefcbc041e7d18fcf2d417879dc5a09997aa64d675b7a3c4b6ce33da13f3fe",
+    "index-en-general.html": "4f20e9f0dba2c4c62c509c6ae114e58d7533fabdbb46a87a8afb8fe3d134bea6",
+    "index-en.html": "96442ec4741ee8269d87ec067c8efa02c266c2afb4532c934da93cfe7acd5e12",
+    "index.html": "68a56912f09c96bc646bc3fc67412f3ffad926e96f893801c9680b5a54a5474a",
+    "print-en-general.html": "ab8fabd74214a688e4981b0fedb562323435d594cc685e00809f6ef5cb9ce82b",
+    "print-en.html": "c445f96b1a567860a79b10bc53ca8e4c38a47bd50aceea09b430e70560f12bb1",
+    "print.html": "551622ecadbf9cc39dfdd0b12136b1de02e3c84915fe9662518fa2f1c69ca560"
+  }
+}
