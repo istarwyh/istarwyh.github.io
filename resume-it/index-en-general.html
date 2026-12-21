@@ -8,7 +8,7 @@
     <meta name="description" content="Peking University,Ant Group,P7,Agent Harness,Agent Runtime,RAG,MCP,Generative UI">
     <meta name="keywords" content="xiaohui,halley,agent architect,agent application lead,agent harness,agent runtime,RAG,embedding,MCP,evaluation,resume">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="stylesheet" href="assets/styles.css?v=c75d0966b27d">
+    <link rel="stylesheet" href="assets/styles.css?v=3fc20763e2cb">
     
 </head>
 
@@ -24,7 +24,8 @@
 <div class="container">
     <div class="sidebar">
         <div class="title">
-            <img src="https://xiaohui-zhangjiakou.oss-cn-zhangjiakou.aliyuncs.com/image/20260618165805272.png" alt="晓灰" style="width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:center top;border:4px solid #fff;display:block;margin:0 auto 8px;">
+            <img src="assets/images/xiaohui.jpg" alt="晓灰" style="width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:center top;border:4px solid #fff;display:block;margin:0 auto 8px;">
+
             <h1>Yihui Wang (Halley)</h1>
             <h2>5 years in backend and AI Agent engineering; built the 8M-MAU Insurance Quick Check Agent and Harness from 0 to 1, now leading “Da Bao · Super Harness”, a new business initiative</h2>
         </div>
@@ -34,8 +35,6 @@
                 <dd><span></span> Yihui Wang (Halley) / Male / 1997</dd>
                 <dd><span>Work Experience:</span>5 Years / P7</dd>
                 <dd><span>Education:</span><div class="education-list"> <div class="education-item"> <div class="education-heading"><strong>Peking University</strong><span>2019–2021</span></div> <div class="education-detail">Software Engineering · Second Bachelor Degree · Rank 15/139</div> </div> <div class="education-item"> <div class="education-heading"><strong>Shihezi University</strong><span>2015–2019</span></div> <div class="education-detail">Rank 1/69</div> </div> <div class="education-item"> <div class="education-heading"><strong>Chongqing University</strong><span>2017–2018</span></div> <div class="education-detail">Exchange · Rank 24/100</div> </div> </div></dd>
-                
-                <dd class="profile-row"><span class="profile-label">English</span><span class="profile-value">CET-6 · <a href="https://xiaohui.cool/program/database/how-to-choose-the-suitable-database" target="_blank">Technical essay</a></span></dd>
                 
                 
                 <dd><span>Blog:</span> <a href="https://xiaohui.cool" target="_blank" rel="noopener">xiaohui.cool</a></dd>
@@ -68,7 +67,7 @@
             
             <li class="someRight profile-honors">
                 <dt><em class="fa fa-bookmark"></em>Honors.</dt>
-                <dd><em class="fa fa-star"></em><span class="honor-date">2026</span><br>Insurance ACE | AI Pioneer</dd><dd><em class="fa fa-trophy"></em><span class="honor-date">2025</span><br>OceanBase AI Hackathon | 2nd Place / Team Leader | MCPAdvisor</dd><dd><em class="fa fa-star"></em><span class="honor-date">2025</span><br>Alibaba & Ant Technical Honors | ATA Best Individual Agent Practice, Ant Outstanding Creator, and Insurance FinTech AI Star</dd><dd><em class="fa fa-code-fork"></em><span class="honor-date">2025</span><br>Ant Open Source Training Camp | Best Contribution Award: AgentUniverse PR #202</dd>
+                <dd><em class="fa fa-trophy"></em>Shanghai (Yangtze River Delta) Entrepreneurship Competition for Young and Mid-Career Participants | Finalist</dd><dd><em class="fa fa-star"></em><span class="honor-date">2026</span><br>Insurance ACE | AI Pioneer</dd><dd><em class="fa fa-trophy"></em><span class="honor-date">2025</span><br>OceanBase AI Hackathon | 2nd Place / Team Leader | MCPAdvisor</dd><dd><em class="fa fa-star"></em><span class="honor-date">2025</span><br>Alibaba & Ant Technical Honors | ATA Best Individual Agent Practice, Ant Outstanding Creator, and Insurance FinTech AI Star</dd><dd><em class="fa fa-code-fork"></em><span class="honor-date">2025</span><br>Ant Open Source Training Camp | Best Contribution Award: AgentUniverse PR #202</dd>
             </li>
             
             
@@ -113,7 +112,7 @@
 
 <li class="project-item">
     <div class="circle"></div>
-    <h4>Insurance Quick Check · Architecture / Context / Page AIGC <span class="project-date">2025.06 - 2026.08</span>
+    <h4>Insurance Quick Check <span class="project-date">2025.06 - 2026.09</span>
         
         <a href="https://xiaohui.cool/program/llm/%E7%9B%B8%E6%AF%94%E5%B1%82%E5%87%BA%E4%B8%8D%E7%A9%B7%E7%9A%84-Agent-%E6%A1%86%E6%9E%B6%EF%BC%8C%E4%B8%8D%E5%8F%98%E7%9A%84-Agent-Protocol-%E6%98%AF%E4%BB%80%E4%B9%88" target="_blank" rel="noopener"><em class="fa fa-link"></em>Details</a>
         
@@ -121,24 +120,9 @@
     </h4>
     <div class="clearfix">
         
-        <p><img src="assets/images/cc.png" alt="Insurance Quick Check architecture" style="float:right;width:125px;margin:0 0 4px 10px;border-radius:4px;">Project owner for the Ant Insurance homepage vertical-search entry. Coordinated two application, one algorithm, two search/recommendation, and three frontend engineers across teams; led the architecture and production pipeline across <strong>context assets, page AIGC, and Chatbot</strong>. A Runtime-Executor-SessionPool Harness supports multiple production workflows and is partly reused by risk-control and post-sales teams. Serves 8M Agent MAU with peak online traffic around <strong>2,000 RPM</strong>.</p>
-<p>Produced structured context from policy documents, OCR materials, and product facts for page AIGC and Chatbot use. Across about <strong>20,000 products and 100,000+ tasks</strong>, long-running scheduling, automatic retries, and quality validation achieved <strong>100% final delivery success</strong>. Over a rolling 200+ sample set, the evaluator measures completeness, faithfulness, logical expression, and compliance at about <strong>98% accuracy</strong>. Meta-evaluation uses RCR (Repeat-Consistency Rate) to measure stability, currently about <strong>90%</strong>; established ESF (Expert-Score Reproducibility) from scratch, aligning expert judgments by Checkpoint and reaching about <strong>70%</strong>.</p>
-
-    </div>
-</li>
-
-<li class="project-item">
-    <div class="circle"></div>
-    <h4>Chatbot · Product-Pool RAG / Embedding / A2UI <span class="project-date">2025.06 - 2026.08</span>
-        
-        <a href="https://xiaohui.cool/program/llm/RAG-%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5%EF%BC%9AQQ-%E4%BA%A7%E5%93%81%E5%8F%AC%E5%9B%9E%E4%B8%8E-QA-%E6%96%87%E6%A1%A3%E5%AF%BC%E8%88%AA" target="_blank" rel="noopener"><em class="fa fa-link"></em>Details</a>
-        
-        
-    </h4>
-    <div class="clearfix">
-        
-        <p>The Chatbot separates product selection from product presentation. Algorithm / search teams own Agentic Search selection on top of my Harness; I owned the product-pool RAG / Embedding pipeline, including query embedding, Elasticsearch retrieval, concurrent fallback, and source navigation over product materials.</p>
-<p>Led the <strong>A2UI backend protocol and event stream</strong>, validating and finalizing the contract through a full-stack demo. The event stream drives the frontend team’s implementation of interactive cards and shelves; I owned the protocol and backend path, while frontend engineers owned production rendering, enabling more complex and flexible generative UI than fixed interfaces.</p>
+        <p><img src="assets/images/cc.png" alt="Insurance Quick Check architecture" style="float:right;width:125px;margin:0 0 4px 10px;border-radius:4px;">Owned the Ant Insurance homepage vertical-search entry and coordinated two application, one algorithm, two search/recommendation, and three frontend engineers. Led the architecture for <strong>structured context, page generation, and Q&amp;A</strong>. A Runtime-Executor-SessionPool Harness supports those workflows and is partly reused for risk control and post-sales. The Agent serves <strong>8M MAU</strong> with peak traffic around <strong>2,000 RPM</strong>.</p>
+<p>Built a context pipeline from policy documents, OCR materials, and product facts for Q&amp;A and hybrid offline/online page generation. Scheduling, retries, and validation achieved <strong>100% final delivery success</strong> for offline workflows across about <strong>20,000 products and 100,000+ tasks</strong>. Evaluation covers completeness, faithfulness, logic, and compliance at about <strong>98% accuracy</strong> over 200+ rolling samples. Meta-evaluation measures <strong>90%</strong> Repeat-Consistency Rate (RCR). I established the Expert-Score Reproducibility (ESF) mechanism, which reproduces expert judgments at individual checkpoints about <strong>70%</strong> of the time.</p>
+<p>Owned <strong>product-pool RAG and embeddings</strong>, including query embeddings, Elasticsearch retrieval, concurrent fallback, and source navigation. The algorithm and search teams reused the Harness and owned Agentic Search product selection. Designed and prototyped the <strong>A2UI backend protocol and event stream</strong> that the frontend team used to render interactive cards and product shelves.</p>
 
     </div>
 </li>
@@ -267,12 +251,12 @@
         </a>
     </div>
     <p>
-        Last updated on: 2026.10.17.
+        Last updated on: 2026.12.12.
         <a href="./index.html">中文</a>
         <a href="./index-en.html">English</a>
         <a href="./index-en.html">AI Application Engineer résumé</a>
     </p>
 </footer>
-<script src="assets/scripts.js?v=c75d0966b27d"></script>
+<script src="assets/scripts.js?v=3fc20763e2cb"></script>
 </body>
 </html>
