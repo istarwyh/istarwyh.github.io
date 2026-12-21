@@ -31,116 +31,29 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
   html[lang="en"] body:not(.print) .sidebar { border-radius: 4px 4px 0 0; }
   html[lang="en"] body:not(.print) .main { border-radius: 0 0 4px 4px; }
 }@-webkit-keyframes throb{0%{-webkit-transform:scale(1);transform:scale(1)}50%{-webkit-transform:scale(.8);transform:scale(.8)}100%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes throb{0%{-webkit-transform:scale(1);transform:scale(1)}50%{-webkit-transform:scale(.8);transform:scale(.8)}100%{-webkit-transform:scale(1);transform:scale(1)}}@-webkit-keyframes blink{0%{-webkit-transform:scale(.1);transform:scale(.1)}10%{-webkit-transform:scale(1);transform:scale(1)}100%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes blink{0%{-webkit-transform:scale(.1);transform:scale(.1)}10%{-webkit-transform:scale(1);transform:scale(1)}100%{-webkit-transform:scale(1);transform:scale(1)}}
-
-@page {
-  size: A4;
-  margin: 12mm 13mm;
-}
-
-body.print {
-  min-width: 0;
-  margin: 0;
-  background: #fff;
-  color: #222;
-  font-size: 10.5pt;
-  line-height: 1.45;
-}
-body.print .site {
-  position: static;
-  width: auto;
-  margin: 0;
-}
-body.print .container {
-  position: static;
-  width: 184mm;
-  max-width: 100%;
-  margin: 0 auto;
-  padding: 0;
-  background: #fff;
-  -webkit-box-shadow: none;
-  box-shadow: none;
-  border-radius: 0;
-  -webkit-box-sizing: border-box;
-  box-sizing: border-box;
-}
-body.print .sidebar,body.print .main {
-  position: static;
-  float: none;
-  width: auto;
-  padding: 0;
-  background: #fff;
-  color: #222;
-  -webkit-box-sizing: border-box;
-  box-sizing: border-box;
-}
-body.print .sidebar { margin-bottom: 3mm; }
-body.print .title { margin: 0 0 4mm; text-align: left; }
-body.print .title img,body.print .exp img,body.print .circle,body.print .fa,body.print footer { display: none !important; }
-body.print .title h1 { font-size: 21pt; line-height: 1.2; font-weight: 700; }
-body.print .title h2 { font-size: 10.5pt; line-height: 1.45; color: #222; }
-body.print .side-info {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  -webkit-column-gap: 7mm;
-  -moz-column-gap: 7mm;
-  column-gap: 7mm;
-  row-gap: 2.5mm;
-}
-body.print .side-info > li { padding-top: 0; -webkit-column-break-inside: avoid; page-break-inside: avoid; break-inside: avoid; }
-body.print .profile-basic { grid-column: 1; grid-row: 1 / 4; }
-body.print .profile-contact,body.print .profile-role,body.print .profile-honors { grid-column: 2; }
-body.print .profile-influence { grid-column: 1 / -1; }
-body.print .profile-honors br,body.print .profile-influence br { display: none; }
-body.print .profile-influence a::after { content: ": "; }
-body.print .profile-honors dd { margin-bottom: 1mm; }
-body.print .honor-date { margin-right: 1.5mm; }
-body.print .side-info dt {
-  font-size: 11pt;
-  line-height: 1.4;
-  font-weight: 700;
-  color: #222;
-  margin-bottom: 1mm;
-}
-body.print .side-info dd,body.print .someRight dd,body.print .profile-value,body.print .education-detail,body.print .education-heading strong,body.print .education-heading span {
-  margin-left: 0;
-  font-size: 10.5pt;
-  line-height: 1.4;
-  opacity: 1;
-}
-body.print .education-item { padding: 1mm 0; border-color: #ddd; }
-body.print .education-list { margin-top: 1mm; }
-body.print .profile-row { margin-top: 1mm; -webkit-box-align: baseline; -ms-flex-align: baseline; align-items: baseline; }
-body.print .profile-label { padding: 0; border: 0; font-size: 10.5pt; opacity: 1; }
-body.print .note { margin-top: 3mm; color: #222; font-size: 10.5pt; }
-body.print .main-info > li { padding-top: 0; }
-body.print .main-info dt {
-  margin: 0 0 2mm;
-  font-size: 13pt;
-  line-height: 1.4;
-  color: #222;
-  border-color: #777;
-}
-body.print h2.exp-title { margin: 2mm 0; font-size: 12pt; line-height: 1.4; color: #222; }
-body.print h4 { position: static; font-size: 11pt; line-height: 1.45; margin-bottom: 1mm; }
-body.print .main-info span { font-size: 10.5pt; }
-body.print .exp { margin-left: 0; border-left: 0; }
-body.print .exp > li { position: static; margin: 0 0 2mm; }
-body.print .exp ul > li { margin: 0 0 2mm; }
-body.print .project-item { -webkit-column-break-inside: avoid; break-inside: avoid; page-break-inside: avoid; }
-body.print .exp p { margin: 0 0 1mm; font-size: 10.5pt; line-height: 1.45; color: #222; }
-body.print .experience p { text-indent: 0; }
-body.print .skill .exp > li { list-style: none; margin: 0 0 1mm; }
-body.print a { color: #222; overflow-wrap: anywhere; }
-body.print h4 a { font-size: 9.5pt; padding: 0; border: 0; text-decoration: underline; }
-body.print dt,body.print h2,body.print h4 { -webkit-column-break-after: avoid; break-after: avoid; page-break-after: avoid; }
-body.print p { orphans: 3; widows: 3; }
-
-@media screen {
-  body.print { padding: 10mm; }
-}
+@page{width:A4;height:A4;margin:0}body.print{min-width:0}body.print .container{width:1080px;position:relative;background-color:#00bfa5;margin:0;zoom:1}body.print .container:before,body.print .container:after{content:"";display:table}body.print .container:after{clear:both}body.print .sidebar{width:310px;padding:20px;margin-bottom:0;position:relative;float:left}body.print .title{margin:14px 0 18px}body.print .title img{width:125px !important;height:125px !important;margin-bottom:8px !important}body.print .title h1{font-size:24px;line-height:30px}body.print .title h2{font-size:13px;line-height:18px}body.print .side-info li{padding-top:14px}body.print .side-info dt{font-size:18px;line-height:28px}body.print .side-info dd{font-size:14px;line-height:20px}body.print .someRight dd{margin-left:18px;font-size:14px;line-height:20px}body.print .skill-name{width:96px;margin-left:12px;margin-right:6px;font-size:13px}body.print .skill-bar-wrap{height:14px;width:122px}body.print .skill-bar{height:14px}body.print .note{margin-top:60px;font-size:16px}body.print .main{position:relative;float:right;left:0;width:770px;padding:10px 18px;-webkit-box-sizing:border-box;box-sizing:border-box}body.print .main-info > li{padding-top:7px}body.print .main-info dt{font-size:22px;line-height:27px;margin:0 0 10px -5px}body.print .main-info dd{font-size:14px;line-height:22px}body.print .main-info span{font-size:15px}body.print h2{font-size:19px;line-height:24px}body.print h2.exp-title{margin:7px 0}body.print h3{font-size:18px;margin:0 0 10px 5px}body.print h4{font-size:16px;line-height:23.3px;bottom:2px}body.print h4 a,body.print h5 a{font-size:12px;padding:0 3px}body.print h5{font-size:16px;line-height:22px}body.print .circle{height:12px;width:12px;left:-25px;top:5px}body.print .exp{border-left:2px solid #00796b;margin-left:13px}body.print .skill .exp{border-left:0}body.print .skill .exp li{list-style:circle;margin-top:5.5px}body.print .exp p{font-size:13.5px;line-height:20.3px;margin-bottom:1px}body.print .experience p{text-indent:16px}body.print .exp > li{margin:7.5px 0 0 19px;top:-3px}body.print .exp img{width:120px !important;float:right !important;margin:0 0 4px 10px !important}body.print .exp ul > li{margin:0 0 3px 0}body.print .efe .task4img{height:65px}body.print footer{display:none}
 @media print {
-  html, body { height: auto; overflow: visible; }
-  body.print .container { width: 100%; max-width: none; margin: 0; }
-  body.print { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body.print {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body.print .exp p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+  body.print .main-info dd { font-size: 14px; }
+  body.print .container { width: 100%; max-width: none; }
+  body.print .sidebar {
+    width: 30%;
+    padding: 20px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  body.print .main {
+    width: 70%;
+    padding: 10px 18px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
 }
 
